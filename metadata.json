@@ -1,0 +1,5 @@
+{
+  "name": "Copy of StickerAI - Line 貼圖生成器",
+  "description": "使用 Gemini AI 生成客製化 Line 貼圖，在聊天介面中預覽，並匯出可直接上傳的貼圖包。",
+  "requestFramePermissions": []
+}
